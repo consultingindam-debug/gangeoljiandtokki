@@ -19,14 +19,18 @@
       rel="icon"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='49' x='7' font-size='49' font-family='serif'%3E%26amp;%3C/text%3E%3C/svg%3E"
     />
-    <script type="module" crossorigin src="./assets/index-BKz0ld8f.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-GgIklDXT.css">
+    <script type="module" crossorigin src="./assets/index-Cbjme-QK.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-dmgkBxOu.css">
   </head>
   <body>
-    <div class="opening" aria-label="청첩장 여는 중"><i>H &amp; S</i><span>2027 · 06 · 19</span></div>
+    <div class="opening" aria-label="청첩장 여는 중"><svg class="ribbon" viewBox="0 0 180 88" fill="none" aria-hidden="true"><path pathLength="1" d="M18 77 Q43 85 70 53 L91 33 C65 4 22 0 31 23 S73 41 91 33 C119 1 155 2 150 19 S113 42 91 33 Q102 55 126 67 T164 68"/><path pathLength="1" d="M31 23 Q55 17 86 35 M147 22 Q124 19 96 34 M83 32 Q90 23 97 32 Q96 43 86 40 Z"/></svg><i lang="en">Wedding Invitation</i><span lang="en">Be with us</span></div>
     <div class="petals" aria-hidden="true"></div>
+    <button id="music" type="button" hidden aria-label="배경음악 재생">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><g class="note"><ellipse cx="8.5" cy="17" rx="3.3" ry="3"/><path d="M11.8 17V3c1.2 2.4 5.8 2.5 6.2 6"/></g><path class="pause" d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>
+    </button>
     <main>
       <header class="cover">
+        <div class="petals cover-petals" aria-hidden="true"></div>
         <h1
           class="cover-title"
           lang="en"
@@ -53,7 +57,6 @@
           <time id="cover-date"></time>
           <p id="cover-place"></p>
         </div>
-        <button id="music" hidden></button>
       </header>
       <section class="block invitation">
         <h2 class="script">Invitation</h2>
@@ -92,13 +95,12 @@
         <p class="subtitle">오시는 길</p>
         <h3 id="venue"></h3>
         <p id="address"></p>
-        <details class="map">
-          <summary>예식장 약도 보기</summary>
+        <div class="map">
           <img
             id="map-image"
             alt="야탑역 4번 출구부터 고속버스터미널을 지나 KT분당센터 뒤편 더 바실리움까지의 공식 약도"
           />
-        </details>
+        </div>
         <nav class="links" aria-label="길찾기" id="map-links"></nav>
         <dl>
           <div>
@@ -116,7 +118,7 @@
         </dl>
       </section>
       <section id="accounts" class="block" hidden>
-        <h2>마음 전하실 곳</h2>
+        <h2 class="script">With heart</h2><p class="subtitle">마음 전하실 곳</p>
       </section>
       <footer class="block">
         <div class="share-controls">
@@ -130,7 +132,7 @@
     </main>
     <dialog id="viewer" aria-label="사진 크게 보기">
       <button class="close icon" autofocus aria-label="사진 닫기">×</button>
-      <button class="zoom-photo" type="button" aria-pressed="false">1.5배 확대</button>
+
       <div class="filmstrip" aria-label="좌우로 넘겨 보기"></div>
       <div class="controls">
         <button class="prev" aria-label="이전 사진">‹</button
